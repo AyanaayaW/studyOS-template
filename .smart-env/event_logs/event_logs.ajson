@@ -88,3 +88,5 @@
 "event_logs:sources:reimport_started": {"key":"sources:reimport_started","ct":8,"first_at":1776693409827,"last_at":1776953709477,"class_name":"EventLog","event_sources":{"run_re_import":8}},
 "event_logs:sources:reimport_progress": {"key":"sources:reimport_progress","ct":31,"first_at":1776693409827,"last_at":1776953709501,"class_name":"EventLog","event_sources":{"run_re_import":31}},
 "event_logs:sources:reimport_completed": {"key":"sources:reimport_completed","ct":8,"first_at":1776693409828,"last_at":1776953711071,"class_name":"EventLog","event_sources":{"run_re_import":8}},
+"event_logs:source:initial_scan_started": {"key":"source:initial_scan_started","ct":1,"first_at":1780161657418,"last_at":1780161657418,"class_name":"EventLog","event_sources":{"init_items":1}},
+"event_logs:source:initial_scan_completed": {"key":"source:initial_scan_completed","ct":1,"first_at":1780161657423,"last_at":1780161657423,"class_name":"EventLog","event_sources":{"init_items":1}},
